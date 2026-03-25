@@ -103,6 +103,17 @@ pnpm test:coverage    # 运行测试并生成覆盖率报告
 pnpm db:studio        # 打开 Drizzle Studio 数据库管理界面
 ```
 
+## 贡献者
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/GoodJobGuide"><img src="https://github.com/GoodJobGuide.png" width="80" /><br /><b>GoodJobGuide</b></a></td>
+    <td align="center"><a href="https://claude.ai"><img src="https://github.com/anthropics.png" width="80" /><br /><b>Claude</b></a><br />AI 协作开发</td>
+  </tr>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
 ## 许可证
 
 [MIT](./LICENSE)

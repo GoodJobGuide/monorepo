@@ -103,6 +103,17 @@ pnpm test:coverage    # Run tests with coverage report
 pnpm db:studio        # Open Drizzle Studio database UI
 ```
 
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/GoodJobGuide"><img src="https://github.com/GoodJobGuide.png" width="80" /><br /><b>GoodJobGuide</b></a></td>
+    <td align="center"><a href="https://claude.ai"><img src="https://github.com/anthropics.png" width="80" /><br /><b>Claude</b></a><br />AI Co-developer</td>
+  </tr>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
 ## License
 
 [MIT](./LICENSE)
