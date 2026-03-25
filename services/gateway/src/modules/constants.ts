@@ -1,0 +1,3 @@
+export const REDIS_CLIENT = 'REDIS_CLIENT'
+export const GATEWAY_CONFIG = 'GATEWAY_CONFIG'
+export const RATE_LIMITER = 'RATE_LIMITER'

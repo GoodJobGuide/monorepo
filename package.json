@@ -1,0 +1,33 @@
+{
+  "name": "goodjob-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "description": "GoodJob monorepo",
+  "author": "",
+  "license": "MIT",
+  "keywords": [],
+  "scripts": {
+    "dev": "turbo dev --filter='!@goodjob/www' --filter='!@goodjob/policy' --concurrency 20",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "lint": "eslint . --fix",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.2.0"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^7.7.0",
+    "@types/node": "^24.12.0",
+    "@vitest/coverage-v8": "^4.1.0",
+    "eslint": "^10.0.3",
+    "eslint-plugin-format": "^2.0.1",
+    "tsx": "^4.21.0",
+    "turbo": "^2.8.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}

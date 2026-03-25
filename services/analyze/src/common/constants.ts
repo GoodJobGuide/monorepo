@@ -1,0 +1,3 @@
+export const DATABASE_POOL = 'DATABASE_POOL'
+export const REDIS_CLIENT = 'REDIS_CLIENT'
+export const ANALYZE_CONFIG = 'ANALYZE_CONFIG'

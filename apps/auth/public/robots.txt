@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /login
+Disallow: /settings
+
+Sitemap: https://auth.goodjob.guide/sitemap.xml

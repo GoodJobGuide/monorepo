@@ -1,0 +1,17 @@
+{
+  "name": "@goodjob/ui",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./composables/seo": "./src/composables/useGjSeo.ts",
+    "./shared-preferences": "./src/utils/shared-preferences.ts",
+    "./styles/community-theme.css": "./styles/community-theme.css"
+  },
+  "main": "./src/index.ts",
+  "peerDependencies": {
+    "@unhead/vue": ">=2.0.0",
+    "vue": "^3.0.0"
+  }
+}

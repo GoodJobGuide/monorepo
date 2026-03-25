@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /favorites
+Disallow: /following
+Disallow: /notifications
+Disallow: /new-post
+Disallow: /posts/edit
+Disallow: /settings
+Disallow: /auth
+
+Sitemap: https://community.goodjob.guide/sitemap.xml

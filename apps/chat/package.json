@@ -1,0 +1,25 @@
+{
+  "name": "@goodjob/chat",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --port 13600",
+    "build": "vite build",
+    "build:ce": "vite build --mode ce && cp dist/gj-chat.* ../community/public/js/",
+    "check-types": "vue-tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pinia": "^3.0.4",
+    "socket.io-client": "^4.8.0",
+    "vue": "^3.5.29"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.8.3",
+    "unocss": "^66.1.0",
+    "vite": "^7.1.9",
+    "vue-tsc": "^3.1.1"
+  }
+}

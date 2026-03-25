@@ -1,0 +1,23 @@
+{
+  "name": "@goodjob/www",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --port 13500",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "check-types": "nuxt typecheck",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@goodjob/ui": "workspace:*",
+    "nuxt": "^3.17.5",
+    "vue": "^3.5.17"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "tailwindcss": "^3.4.17"
+  }
+}

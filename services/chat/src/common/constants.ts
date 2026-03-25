@@ -1,0 +1,3 @@
+export const DATABASE_CLIENT = 'DATABASE_CLIENT'
+export const REDIS_CLIENT = 'REDIS_CLIENT'
+export const CHAT_CONFIG = 'CHAT_CONFIG'

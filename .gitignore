@@ -1,0 +1,26 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+.turbo
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# IDE files
+.idea
+
+# OS files
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example

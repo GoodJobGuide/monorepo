@@ -1,0 +1,17 @@
+# GoodJob Policy Center
+
+> GoodJob.Guide 政策中心，包含隐私政策、使用条款及社区规则。
+
+## 政策页面
+
+- [隐私政策](https://policy.goodjob.guide/privacy)
+- [使用条款](https://policy.goodjob.guide/terms)
+- [社区规则](https://policy.goodjob.guide/community-rules)
+- [内容政策](https://policy.goodjob.guide/content-policy)
+- [AI 政策](https://policy.goodjob.guide/ai-policy)
+- [申诉流程](https://policy.goodjob.guide/appeals)
+- [举报指南](https://policy.goodjob.guide/reporting)
+- [版权政策](https://policy.goodjob.guide/copyright)
+- [数据权利](https://policy.goodjob.guide/data-rights)
+- [执法协助](https://policy.goodjob.guide/law-enforcement)
+- [匿名政策](https://policy.goodjob.guide/anonymous-policy)

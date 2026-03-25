@@ -1,0 +1,40 @@
+:root {
+  /* Chat bubble colors */
+  --chat-bubble-self: var(--gj-primary);
+  --chat-bubble-self-text: #ffffff;
+  --chat-bubble-other: var(--gj-elevated);
+  --chat-bubble-other-text: var(--gj-text);
+
+  /* Input area */
+  --chat-input-bg: var(--gj-panel);
+  --chat-input-border: var(--gj-border);
+  --chat-input-text: var(--gj-text);
+  --chat-input-placeholder: var(--gj-muted);
+
+  /* System message */
+  --chat-system-bg: var(--gj-chip);
+  --chat-system-text: var(--gj-muted);
+
+  /* Header */
+  --chat-header-bg: rgba(255, 255, 255, 0.85);
+  --chat-header-blur: 12px;
+
+  /* Unread divider */
+  --chat-unread-line: var(--gj-primary);
+  --chat-unread-text: var(--gj-primary);
+
+  /* Misc */
+  --chat-time-text: var(--gj-muted);
+  --chat-mention-bg: rgba(8, 154, 75, 0.1);
+  --chat-mention-text: var(--gj-primary);
+}
+
+[data-theme="dark"] {
+  --chat-bubble-self: var(--gj-primary);
+  --chat-bubble-self-text: #ffffff;
+  --chat-bubble-other: var(--gj-elevated);
+  --chat-bubble-other-text: var(--gj-text);
+  --chat-header-bg: rgba(30, 30, 30, 0.85);
+  --chat-system-bg: var(--gj-chip);
+  --chat-system-text: var(--gj-muted);
+}
